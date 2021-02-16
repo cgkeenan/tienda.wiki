@@ -1,0 +1,1 @@
+Proyecto sobre una tienda de moda utilizando en motor de tiendas PrestaShop.
